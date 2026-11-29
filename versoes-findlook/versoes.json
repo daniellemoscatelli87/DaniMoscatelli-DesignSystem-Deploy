@@ -1,5 +1,5 @@
 {
-  "atual": "v107",
+  "atual": "v108",
   "versoes": [
     {
       "versao": "v1",
@@ -3747,7 +3747,7 @@
       "versao": "v108",
       "fonte_sha": "94b8bc6e662afdb810ce34e0fb1cac4c1d677c62",
       "data": "2026-11-29T08:47:04.600Z",
-      "status": "retida",
+      "status": "publicada",
       "inventario": "versoes-findlook/v108.json",
       "removidos": {
         "menu_grupos": [],
@@ -3786,7 +3786,8 @@
           "--etiqueta-secao-borda",
           "--etiqueta-secao-fundo"
         ]
-      }
+      },
+      "publicada_em": "2026-11-29T08:48:58.548Z"
     }
   ],
   "publicacoes": [
@@ -4324,6 +4325,11 @@
       "data": "2026-11-28T15:29:45.639Z",
       "versao": "v107",
       "evento": "nova"
+    },
+    {
+      "data": "2026-11-29T08:48:58.548Z",
+      "versao": "v108",
+      "evento": "aceita"
     }
   ]
 }
