@@ -1,5 +1,5 @@
 {
-  "atual": "v78",
+  "atual": "v79",
   "versoes": [
     {
       "versao": "v1",
@@ -2846,6 +2846,37 @@
         ]
       },
       "publicada_em": "2026-11-29T08:48:48.189Z"
+    },
+    {
+      "versao": "v79",
+      "fonte_sha": "f8779e59b09cb313fa583cb3c5fc9f3a12ade507",
+      "data": "2026-11-29T23:42:41.228Z",
+      "status": "publicada",
+      "inventario": "versoes/v79.json",
+      "removidos": {
+        "menu_grupos": [],
+        "menu_itens": [],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [],
+        "tokens": []
+      },
+      "adicionados": {
+        "menu_grupos": [],
+        "menu_itens": [
+          "buttons/botao-suave",
+          "campos/campo-com-botao"
+        ],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [
+          "campo-com-botao"
+        ],
+        "tokens": [
+          "--color-success-foreground"
+        ]
+      },
+      "publicada_em": "2026-11-29T23:42:41.228Z"
     }
   ],
   "publicacoes": [
@@ -3238,6 +3269,11 @@
       "data": "2026-11-29T08:48:48.189Z",
       "versao": "v78",
       "evento": "aceita"
+    },
+    {
+      "data": "2026-11-29T23:42:41.228Z",
+      "versao": "v79",
+      "evento": "nova"
     }
   ]
 }
