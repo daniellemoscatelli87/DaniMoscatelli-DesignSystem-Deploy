@@ -3742,6 +3742,51 @@
         ]
       },
       "publicada_em": "2026-11-28T15:29:45.639Z"
+    },
+    {
+      "versao": "v108",
+      "fonte_sha": "94b8bc6e662afdb810ce34e0fb1cac4c1d677c62",
+      "data": "2026-11-29T08:47:04.600Z",
+      "status": "retida",
+      "inventario": "versoes-findlook/v108.json",
+      "removidos": {
+        "menu_grupos": [],
+        "menu_itens": [
+          "badges/badges",
+          "badges/selo",
+          "badges/selo-secao"
+        ],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [],
+        "tokens": []
+      },
+      "adicionados": {
+        "menu_grupos": [],
+        "menu_itens": [
+          "badges/badge-contador",
+          "badges/chips-filtraveis",
+          "badges/etiqueta-com-marcador",
+          "badges/etiqueta-de-estado",
+          "badges/etiqueta-de-secao",
+          "badges/etiqueta-de-tema",
+          "badges/etiquetas",
+          "badges/pilula-de-destaque-tipo"
+        ],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [
+          "etiqueta"
+        ],
+        "tokens": [
+          "--ds-etq-borda",
+          "--ds-etq-fundo",
+          "--ds-etq-sombra",
+          "--ds-etq-texto",
+          "--etiqueta-secao-borda",
+          "--etiqueta-secao-fundo"
+        ]
+      }
     }
   ],
   "publicacoes": [
