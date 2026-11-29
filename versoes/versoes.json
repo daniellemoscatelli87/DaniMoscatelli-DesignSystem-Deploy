@@ -2800,6 +2800,51 @@
         ]
       },
       "publicada_em": "2026-11-28T15:29:47.030Z"
+    },
+    {
+      "versao": "v78",
+      "fonte_sha": "09904158698e53d3feca82bab296ad17f5788547",
+      "data": "2026-11-29T08:47:06.499Z",
+      "status": "retida",
+      "inventario": "versoes/v78.json",
+      "removidos": {
+        "menu_grupos": [],
+        "menu_itens": [
+          "badges/badges",
+          "badges/selo",
+          "badges/selo-secao"
+        ],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [],
+        "tokens": []
+      },
+      "adicionados": {
+        "menu_grupos": [],
+        "menu_itens": [
+          "badges/badge-contador",
+          "badges/chips-filtraveis",
+          "badges/etiqueta-com-marcador",
+          "badges/etiqueta-de-estado",
+          "badges/etiqueta-de-secao",
+          "badges/etiqueta-de-tema",
+          "badges/etiquetas",
+          "badges/pilula-de-destaque-tipo"
+        ],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [
+          "etiqueta"
+        ],
+        "tokens": [
+          "--ds-etq-borda",
+          "--ds-etq-fundo",
+          "--ds-etq-sombra",
+          "--ds-etq-texto",
+          "--etiqueta-secao-borda",
+          "--etiqueta-secao-fundo"
+        ]
+      }
     }
   ],
   "publicacoes": [
