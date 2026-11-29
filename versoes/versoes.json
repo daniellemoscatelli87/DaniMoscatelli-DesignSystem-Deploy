@@ -1,5 +1,5 @@
 {
-  "atual": "v77",
+  "atual": "v78",
   "versoes": [
     {
       "versao": "v1",
@@ -2805,7 +2805,7 @@
       "versao": "v78",
       "fonte_sha": "09904158698e53d3feca82bab296ad17f5788547",
       "data": "2026-11-29T08:47:06.499Z",
-      "status": "retida",
+      "status": "publicada",
       "inventario": "versoes/v78.json",
       "removidos": {
         "menu_grupos": [],
@@ -2844,7 +2844,8 @@
           "--etiqueta-secao-borda",
           "--etiqueta-secao-fundo"
         ]
-      }
+      },
+      "publicada_em": "2026-11-29T08:48:48.189Z"
     }
   ],
   "publicacoes": [
@@ -3232,6 +3233,11 @@
       "data": "2026-11-28T15:29:47.030Z",
       "versao": "v77",
       "evento": "nova"
+    },
+    {
+      "data": "2026-11-29T08:48:48.189Z",
+      "versao": "v78",
+      "evento": "aceita"
     }
   ]
 }
