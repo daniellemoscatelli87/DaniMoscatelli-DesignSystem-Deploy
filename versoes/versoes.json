@@ -1,5 +1,5 @@
 {
-  "atual": "v85",
+  "atual": "v86",
   "versoes": [
     {
       "versao": "v1",
@@ -3106,6 +3106,46 @@
         ]
       },
       "publicada_em": "2026-11-30T22:27:53.496Z"
+    },
+    {
+      "versao": "v86",
+      "fonte_sha": "46368a32cd2f94a57ba573f143c56178bf0ee83d",
+      "data": "2026-11-30T22:45:23.025Z",
+      "status": "publicada",
+      "inventario": "versoes/v86.json",
+      "removidos": {
+        "menu_grupos": [],
+        "menu_itens": [],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [],
+        "tokens": []
+      },
+      "adicionados": {
+        "menu_grupos": [],
+        "menu_itens": [],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [],
+        "tokens": [
+          "--ds-pilares-ciclo",
+          "--ds-pilares-contorno",
+          "--ds-pilares-cor",
+          "--ds-pilares-halo",
+          "--ds-pilares-halo-icone",
+          "--ds-pilares-halo-no",
+          "--ds-pilares-icone",
+          "--ds-pilares-icone-svg",
+          "--ds-pilares-ligacao",
+          "--ds-pilares-pulso",
+          "--ds-pilares-texto",
+          "--ds-pilares-texto-cor",
+          "--ds-pilares-texto-largura",
+          "--ds-pilares-titulo",
+          "--ds-pilares-titulo-altura"
+        ]
+      },
+      "publicada_em": "2026-11-30T22:45:23.025Z"
     }
   ],
   "publicacoes": [
@@ -3533,6 +3573,11 @@
       "data": "2026-11-30T22:27:53.496Z",
       "versao": "v85",
       "evento": "aceita"
+    },
+    {
+      "data": "2026-11-30T22:45:23.025Z",
+      "versao": "v86",
+      "evento": "nova"
     }
   ]
 }
