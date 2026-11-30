@@ -1,5 +1,5 @@
 {
-  "atual": "v113",
+  "atual": "v114",
   "versoes": [
     {
       "versao": "v1",
@@ -4033,6 +4033,40 @@
         "tokens": []
       },
       "publicada_em": "2026-11-30T20:26:24.777Z"
+    },
+    {
+      "versao": "v114",
+      "fonte_sha": "90ec04f33cf040f856ae850ce67b7cd1c0c28fd4",
+      "data": "2026-11-30T22:26:37.076Z",
+      "status": "publicada",
+      "inventario": "versoes-findlook/v114.json",
+      "removidos": {
+        "menu_grupos": [],
+        "menu_itens": [],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [],
+        "tokens": []
+      },
+      "adicionados": {
+        "menu_grupos": [],
+        "menu_itens": [
+          "site/site-card-com-luz"
+        ],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [
+          "card-frente",
+          "luz-do-cursor"
+        ],
+        "tokens": [
+          "--ds-luz-borda",
+          "--ds-luz-cor",
+          "--ds-luz-x",
+          "--ds-luz-y"
+        ]
+      },
+      "publicada_em": "2026-11-30T22:26:37.076Z"
     }
   ],
   "publicacoes": [
@@ -4599,6 +4633,11 @@
     {
       "data": "2026-11-30T20:26:24.777Z",
       "versao": "v113",
+      "evento": "nova"
+    },
+    {
+      "data": "2026-11-30T22:26:37.076Z",
+      "versao": "v114",
       "evento": "nova"
     }
   ]
