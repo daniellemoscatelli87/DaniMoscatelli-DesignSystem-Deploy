@@ -3073,6 +3073,38 @@
         "tokens": []
       },
       "publicada_em": "2026-11-30T20:27:53.793Z"
+    },
+    {
+      "versao": "v85",
+      "fonte_sha": "f42ac24b8d500f41470af03d8c6f0a051bde7aef",
+      "data": "2026-11-30T22:26:12.185Z",
+      "status": "retida",
+      "inventario": "versoes/v85.json",
+      "removidos": {
+        "menu_grupos": [],
+        "menu_itens": [],
+        "secoes": [],
+        "ancoras": [
+          "site-frentes"
+        ],
+        "componentes": [],
+        "tokens": []
+      },
+      "adicionados": {
+        "menu_grupos": [],
+        "menu_itens": [],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [
+          "luz-do-cursor"
+        ],
+        "tokens": [
+          "--ds-luz-borda",
+          "--ds-luz-cor",
+          "--ds-luz-x",
+          "--ds-luz-y"
+        ]
+      }
     }
   ],
   "publicacoes": [
