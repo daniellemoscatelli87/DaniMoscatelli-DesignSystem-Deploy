@@ -1,5 +1,5 @@
 {
-  "atual": "v109",
+  "atual": "v110",
   "versoes": [
     {
       "versao": "v1",
@@ -3822,7 +3822,7 @@
       "versao": "v110",
       "fonte_sha": "70f00d06070d199f938ae0d24afc0db2a8f43b5f",
       "data": "2026-11-30T17:52:42.015Z",
-      "status": "retida",
+      "status": "publicada",
       "inventario": "versoes-findlook/v110.json",
       "removidos": {
         "menu_grupos": [],
@@ -3955,7 +3955,8 @@
           "--termometro-4",
           "--termometro-5"
         ]
-      }
+      },
+      "publicada_em": "2026-11-30T17:54:54.764Z"
     }
   ],
   "publicacoes": [
@@ -4503,6 +4504,11 @@
       "data": "2026-11-29T23:42:48.600Z",
       "versao": "v109",
       "evento": "nova"
+    },
+    {
+      "data": "2026-11-30T17:54:54.764Z",
+      "versao": "v110",
+      "evento": "aceita"
     }
   ]
 }
