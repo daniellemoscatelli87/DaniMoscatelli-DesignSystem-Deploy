@@ -1,5 +1,5 @@
 {
-  "atual": "v114",
+  "atual": "v115",
   "versoes": [
     {
       "versao": "v1",
@@ -4067,6 +4067,35 @@
         ]
       },
       "publicada_em": "2026-11-30T22:26:37.076Z"
+    },
+    {
+      "versao": "v115",
+      "fonte_sha": "7692c48049d4e1132fae090803108c566df7e909",
+      "data": "2026-12-01T00:10:58.830Z",
+      "status": "publicada",
+      "inventario": "versoes-findlook/v115.json",
+      "removidos": {
+        "menu_grupos": [],
+        "menu_itens": [],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [],
+        "tokens": []
+      },
+      "adicionados": {
+        "menu_grupos": [],
+        "menu_itens": [
+          "sidepanel/sidepanel-faixas",
+          "sidepanel/sidepanel-qual-usar"
+        ],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [],
+        "tokens": [
+          "--painel-lateral-faixa"
+        ]
+      },
+      "publicada_em": "2026-12-01T00:10:58.830Z"
     }
   ],
   "publicacoes": [
@@ -4638,6 +4667,11 @@
     {
       "data": "2026-11-30T22:26:37.076Z",
       "versao": "v114",
+      "evento": "nova"
+    },
+    {
+      "data": "2026-12-01T00:10:58.830Z",
+      "versao": "v115",
       "evento": "nova"
     }
   ]
