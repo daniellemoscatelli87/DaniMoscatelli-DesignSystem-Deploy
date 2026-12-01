@@ -1,5 +1,5 @@
 {
-  "atual": "v126",
+  "atual": "v127",
   "versoes": [
     {
       "versao": "v1",
@@ -4387,6 +4387,36 @@
         "tokens": []
       },
       "publicada_em": "2026-12-01T04:31:01.721Z"
+    },
+    {
+      "versao": "v127",
+      "fonte_sha": "5a524cdd0fbc09bf4f178d3b10560a648b299105",
+      "data": "2026-12-01T05:13:39.321Z",
+      "status": "publicada",
+      "inventario": "versoes-findlook/v127.json",
+      "removidos": {
+        "menu_grupos": [],
+        "menu_itens": [],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [],
+        "tokens": []
+      },
+      "adicionados": {
+        "menu_grupos": [],
+        "menu_itens": [
+          "site/site-carrossel-depoimentos"
+        ],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [
+          "carrossel-de-depoimentos"
+        ],
+        "tokens": [
+          "--ds-carrossel-respiro"
+        ]
+      },
+      "publicada_em": "2026-12-01T05:13:39.321Z"
     }
   ],
   "publicacoes": [
@@ -5014,6 +5044,11 @@
       "data": "2026-12-01T04:31:01.721Z",
       "versao": "v126",
       "evento": "aceita"
+    },
+    {
+      "data": "2026-12-01T05:13:39.321Z",
+      "versao": "v127",
+      "evento": "nova"
     }
   ]
 }
