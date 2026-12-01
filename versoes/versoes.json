@@ -3434,6 +3434,38 @@
         "tokens": []
       },
       "publicada_em": "2026-12-01T03:28:14.657Z"
+    },
+    {
+      "versao": "v98",
+      "fonte_sha": "bbdd801d2850e097c0b4062606fa40d6c8d7d4ac",
+      "data": "2026-12-01T04:23:21.885Z",
+      "status": "retida",
+      "inventario": "versoes/v98.json",
+      "removidos": {
+        "menu_grupos": [],
+        "menu_itens": [],
+        "secoes": [],
+        "ancoras": [
+          "breadcrumb",
+          "tabs"
+        ],
+        "componentes": [],
+        "tokens": []
+      },
+      "adicionados": {
+        "menu_grupos": [],
+        "menu_itens": [
+          "overlays/cabecalho-pagina",
+          "overlays/mais-acoes"
+        ],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [
+          "abas-ou-acordeao",
+          "mais-acoes"
+        ],
+        "tokens": []
+      }
     }
   ],
   "publicacoes": [
