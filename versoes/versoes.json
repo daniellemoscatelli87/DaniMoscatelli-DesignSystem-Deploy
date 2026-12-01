@@ -1,5 +1,5 @@
 {
-  "atual": "v88",
+  "atual": "v89",
   "versoes": [
     {
       "versao": "v1",
@@ -3199,6 +3199,43 @@
         "tokens": []
       },
       "publicada_em": "2026-12-01T00:20:43.759Z"
+    },
+    {
+      "versao": "v89",
+      "fonte_sha": "0ee061519de01ba746ebb532d3cd6a5348239c33",
+      "data": "2026-12-01T00:42:30.547Z",
+      "status": "publicada",
+      "inventario": "versoes/v89.json",
+      "removidos": {
+        "menu_grupos": [],
+        "menu_itens": [],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [],
+        "tokens": []
+      },
+      "adicionados": {
+        "menu_grupos": [],
+        "menu_itens": [
+          "secoes-site/secoes-convite"
+        ],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [
+          "card-de-convite"
+        ],
+        "tokens": [
+          "--ds-card-convite-apoio",
+          "--ds-card-convite-botao-texto",
+          "--ds-card-convite-foto",
+          "--ds-card-convite-icone",
+          "--ds-card-convite-raio",
+          "--ds-card-convite-sombra",
+          "--ds-card-convite-texto-cor",
+          "--ds-card-convite-titulo-cor"
+        ]
+      },
+      "publicada_em": "2026-12-01T00:42:30.547Z"
     }
   ],
   "publicacoes": [
@@ -3640,6 +3677,11 @@
     {
       "data": "2026-12-01T00:20:43.759Z",
       "versao": "v88",
+      "evento": "nova"
+    },
+    {
+      "data": "2026-12-01T00:42:30.547Z",
+      "versao": "v89",
       "evento": "nova"
     }
   ]
