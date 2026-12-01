@@ -1,5 +1,5 @@
 {
-  "atual": "v99",
+  "atual": "v100",
   "versoes": [
     {
       "versao": "v1",
@@ -3499,6 +3499,36 @@
         "tokens": []
       },
       "publicada_em": "2026-12-01T04:31:03.097Z"
+    },
+    {
+      "versao": "v100",
+      "fonte_sha": "b4d236b930e4685c6f8c61f1511720a4037cb5b5",
+      "data": "2026-12-01T05:13:43.749Z",
+      "status": "publicada",
+      "inventario": "versoes/v100.json",
+      "removidos": {
+        "menu_grupos": [],
+        "menu_itens": [],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [],
+        "tokens": []
+      },
+      "adicionados": {
+        "menu_grupos": [],
+        "menu_itens": [
+          "secoes-site/secoes-carrossel-depoimentos"
+        ],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [
+          "carrossel-de-depoimentos"
+        ],
+        "tokens": [
+          "--ds-carrossel-respiro"
+        ]
+      },
+      "publicada_em": "2026-12-01T05:13:43.749Z"
     }
   ],
   "publicacoes": [
@@ -3991,6 +4021,11 @@
       "data": "2026-12-01T04:31:03.097Z",
       "versao": "v99",
       "evento": "aceita"
+    },
+    {
+      "data": "2026-12-01T05:13:43.749Z",
+      "versao": "v100",
+      "evento": "nova"
     }
   ]
 }
