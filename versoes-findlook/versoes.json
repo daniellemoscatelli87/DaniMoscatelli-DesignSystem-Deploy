@@ -4318,6 +4318,40 @@
         "tokens": []
       },
       "publicada_em": "2026-12-01T03:28:15.329Z"
+    },
+    {
+      "versao": "v125",
+      "fonte_sha": "9e8ee3932c9e1950b76154b5f1ec38aa6a4778a0",
+      "data": "2026-12-01T04:23:27.395Z",
+      "status": "retida",
+      "inventario": "versoes-findlook/v125.json",
+      "removidos": {
+        "menu_grupos": [],
+        "menu_itens": [],
+        "secoes": [],
+        "ancoras": [
+          "breadcrumb",
+          "cabecalho-pagina",
+          "tabs"
+        ],
+        "componentes": [],
+        "tokens": []
+      },
+      "adicionados": {
+        "menu_grupos": [],
+        "menu_itens": [
+          "overlays/mais-acoes"
+        ],
+        "secoes": [],
+        "ancoras": [
+          "cabecalho-pagina-cards"
+        ],
+        "componentes": [
+          "abas-ou-acordeao",
+          "mais-acoes"
+        ],
+        "tokens": []
+      }
     }
   ],
   "publicacoes": [
