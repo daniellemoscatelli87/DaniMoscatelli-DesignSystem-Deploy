@@ -3466,6 +3466,38 @@
         ],
         "tokens": []
       }
+    },
+    {
+      "versao": "v99",
+      "fonte_sha": "e0a72020aff5ab375d22a3bdb5d24390c00329c9",
+      "data": "2026-12-01T04:28:38.762Z",
+      "status": "retida",
+      "inventario": "versoes/v99.json",
+      "removidos": {
+        "menu_grupos": [],
+        "menu_itens": [],
+        "secoes": [],
+        "ancoras": [
+          "breadcrumb",
+          "tabs"
+        ],
+        "componentes": [],
+        "tokens": []
+      },
+      "adicionados": {
+        "menu_grupos": [],
+        "menu_itens": [
+          "overlays/cabecalho-pagina",
+          "overlays/mais-acoes"
+        ],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [
+          "abas-ou-acordeao",
+          "mais-acoes"
+        ],
+        "tokens": []
+      }
     }
   ],
   "publicacoes": [
