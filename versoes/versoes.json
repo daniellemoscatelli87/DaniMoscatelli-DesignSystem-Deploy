@@ -1,5 +1,5 @@
 {
-  "atual": "v93",
+  "atual": "v94",
   "versoes": [
     {
       "versao": "v1",
@@ -3336,6 +3336,30 @@
         "tokens": []
       },
       "publicada_em": "2026-12-01T02:46:39.019Z"
+    },
+    {
+      "versao": "v94",
+      "fonte_sha": "202e5ffd48e346893d841f99625f646f2959d925",
+      "data": "2026-12-01T03:02:24.466Z",
+      "status": "publicada",
+      "inventario": "versoes/v94.json",
+      "removidos": {
+        "menu_grupos": [],
+        "menu_itens": [],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [],
+        "tokens": []
+      },
+      "adicionados": {
+        "menu_grupos": [],
+        "menu_itens": [],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [],
+        "tokens": []
+      },
+      "publicada_em": "2026-12-01T03:02:24.466Z"
     }
   ],
   "publicacoes": [
@@ -3802,6 +3826,11 @@
     {
       "data": "2026-12-01T02:46:39.019Z",
       "versao": "v93",
+      "evento": "nova"
+    },
+    {
+      "data": "2026-12-01T03:02:24.466Z",
+      "versao": "v94",
       "evento": "nova"
     }
   ]
