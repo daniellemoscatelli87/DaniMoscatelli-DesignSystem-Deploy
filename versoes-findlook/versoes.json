@@ -4471,6 +4471,33 @@
         "tokens": []
       },
       "publicada_em": "2026-12-01T05:45:18.121Z"
+    },
+    {
+      "versao": "v130",
+      "fonte_sha": "8982f41f16ba7106bd9feb293e1373fc0d078568",
+      "data": "2026-12-02T00:44:45.015Z",
+      "status": "retida",
+      "inventario": "versoes-findlook/v130.json",
+      "removidos": {
+        "menu_grupos": [],
+        "menu_itens": [
+          "feedback/alerta-sem-titulo"
+        ],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [],
+        "tokens": []
+      },
+      "adicionados": {
+        "menu_grupos": [],
+        "menu_itens": [
+          "feedback/titulo-e-descricao"
+        ],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [],
+        "tokens": []
+      }
     }
   ],
   "publicacoes": [
