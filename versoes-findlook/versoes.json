@@ -1,5 +1,5 @@
 {
-  "atual": "v130",
+  "atual": "v131",
   "versoes": [
     {
       "versao": "v1",
@@ -4504,7 +4504,7 @@
       "versao": "v131",
       "fonte_sha": "0ef49486d80d6dd64eedcb5cae873940b48741cb",
       "data": "2026-12-05T07:37:07.507Z",
-      "status": "retida",
+      "status": "publicada",
       "inventario": "versoes-findlook/v131.json",
       "removidos": {
         "menu_grupos": [
@@ -4558,7 +4558,8 @@
         ],
         "componentes": [],
         "tokens": []
-      }
+      },
+      "publicada_em": "2026-12-05T09:30:07.946Z"
     }
   ],
   "publicacoes": [
@@ -5205,6 +5206,11 @@
     {
       "data": "2026-12-02T00:47:03.431Z",
       "versao": "v130",
+      "evento": "aceita"
+    },
+    {
+      "data": "2026-12-05T09:30:07.946Z",
+      "versao": "v131",
       "evento": "aceita"
     }
   ]
