@@ -3611,6 +3611,62 @@
         "tokens": []
       },
       "publicada_em": "2026-12-02T00:47:08.399Z"
+    },
+    {
+      "versao": "v104",
+      "fonte_sha": "d26b9694cd1e2eb366d52603c5a3b9981d455256",
+      "data": "2026-12-05T07:37:06.420Z",
+      "status": "retida",
+      "inventario": "versoes/v104.json",
+      "removidos": {
+        "menu_grupos": [
+          "header"
+        ],
+        "menu_itens": [
+          "header/header-a11y",
+          "header/header-backgrounds",
+          "header/header-demo",
+          "header/header-logo-celular",
+          "header/header-mobile",
+          "header/header-models",
+          "header/header-scroll",
+          "header/header-tokens",
+          "header/header-usage",
+          "molduras/molduras-cabecalho",
+          "navegacao-landing/nav-hero-aba",
+          "overlays/cabecalho-pagina",
+          "overlays/mais-acoes",
+          "overlays/menu-da-conta"
+        ],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [],
+        "tokens": []
+      },
+      "adicionados": {
+        "menu_grupos": [
+          "estrutura-de-pagina",
+          "navegacao"
+        ],
+        "menu_itens": [
+          "buttons/mais-acoes",
+          "cabecalho-interno/cabecalho-interno",
+          "header-global/header-global",
+          "hero/hero",
+          "menu-lateral/menu-lateral"
+        ],
+        "secoes": [
+          "CabecalhoInterno",
+          "HeaderGlobal",
+          "Hero",
+          "MenuLateral"
+        ],
+        "ancoras": [
+          "casca-do-painel"
+        ],
+        "componentes": [],
+        "tokens": []
+      }
     }
   ],
   "publicacoes": [
