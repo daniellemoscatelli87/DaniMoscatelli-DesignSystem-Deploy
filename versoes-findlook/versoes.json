@@ -4499,6 +4499,66 @@
         "tokens": []
       },
       "publicada_em": "2026-12-02T00:47:03.431Z"
+    },
+    {
+      "versao": "v131",
+      "fonte_sha": "0ef49486d80d6dd64eedcb5cae873940b48741cb",
+      "data": "2026-12-05T07:37:07.507Z",
+      "status": "retida",
+      "inventario": "versoes-findlook/v131.json",
+      "removidos": {
+        "menu_grupos": [
+          "header"
+        ],
+        "menu_itens": [
+          "header/header-a11y",
+          "header/header-backgrounds",
+          "header/header-demo",
+          "header/header-logo-celular",
+          "header/header-mobile",
+          "header/header-models",
+          "header/header-scroll",
+          "header/header-tokens",
+          "header/header-usage",
+          "navegacao-landing/nav-hero-aba",
+          "overlays/barra-superior",
+          "overlays/cabecalho-pagina",
+          "overlays/mais-acoes",
+          "overlays/menu-da-conta",
+          "overlays/menu-painel",
+          "site/site-cabecalho"
+        ],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [],
+        "tokens": []
+      },
+      "adicionados": {
+        "menu_grupos": [
+          "estrutura-de-pagina",
+          "navegacao"
+        ],
+        "menu_itens": [
+          "buttons/mais-acoes",
+          "cabecalho-interno/cabecalho-interno",
+          "header-global/header-global",
+          "hero/hero",
+          "menu-lateral/menu-lateral"
+        ],
+        "secoes": [
+          "CabecalhoInterno",
+          "HeaderGlobal",
+          "Hero",
+          "MenuLateral"
+        ],
+        "ancoras": [
+          "cabecalho-com-ilustracao-ajuste",
+          "cabecalho-com-ilustracao-ilustracao",
+          "cabecalho-com-ilustracao-props"
+        ],
+        "componentes": [],
+        "tokens": []
+      }
     }
   ],
   "publicacoes": [
