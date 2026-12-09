@@ -1,5 +1,5 @@
 {
-  "atual": "v133",
+  "atual": "v134",
   "versoes": [
     {
       "versao": "v1",
@@ -4608,6 +4608,34 @@
         "tokens": []
       },
       "publicada_em": "2026-12-06T08:32:29.809Z"
+    },
+    {
+      "versao": "v134",
+      "fonte_sha": "5261ce6b4d2759dd13c8a7999678616092e968f5",
+      "data": "2026-12-09T06:02:49.654Z",
+      "status": "publicada",
+      "inventario": "versoes-findlook/v134.json",
+      "removidos": {
+        "menu_grupos": [],
+        "menu_itens": [],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [],
+        "tokens": []
+      },
+      "adicionados": {
+        "menu_grupos": [],
+        "menu_itens": [
+          "data/cartao-sobre-o-mapa"
+        ],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [
+          "cartao-sobre-o-mapa"
+        ],
+        "tokens": []
+      },
+      "publicada_em": "2026-12-09T06:02:49.654Z"
     }
   ],
   "publicacoes": [
@@ -5269,6 +5297,11 @@
     {
       "data": "2026-12-06T08:32:29.809Z",
       "versao": "v133",
+      "evento": "nova"
+    },
+    {
+      "data": "2026-12-09T06:02:49.654Z",
+      "versao": "v134",
       "evento": "nova"
     }
   ]
