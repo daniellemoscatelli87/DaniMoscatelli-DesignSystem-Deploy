@@ -4636,6 +4636,59 @@
         "tokens": []
       },
       "publicada_em": "2026-12-09T06:02:49.654Z"
+    },
+    {
+      "versao": "v135",
+      "fonte_sha": "c7a792df71d4eca90ceb4f228e0fbf60777c9d9f",
+      "data": "2026-12-11T17:10:03.700Z",
+      "status": "retida",
+      "inventario": "versoes-findlook/v135.json",
+      "removidos": {
+        "menu_grupos": [],
+        "menu_itens": [
+          "stepper/stepper-anatomy"
+        ],
+        "secoes": [],
+        "ancoras": [
+          "stepper-anatomy"
+        ],
+        "componentes": [],
+        "tokens": []
+      },
+      "adicionados": {
+        "menu_grupos": [],
+        "menu_itens": [
+          "feedback/lista-de-requisitos",
+          "feedback/nota",
+          "stepper/stepper-conteudo",
+          "stepper/stepper-controles",
+          "stepper/stepper-estados",
+          "stepper/stepper-modelo-abas",
+          "stepper/stepper-modelo-acordeao",
+          "stepper/stepper-modelo-barra",
+          "stepper/stepper-modelo-icones",
+          "stepper/stepper-modelo-lateral",
+          "stepper/stepper-modelos"
+        ],
+        "secoes": [],
+        "ancoras": [
+          "nota",
+          "stepper-conteudo",
+          "stepper-controles",
+          "stepper-estados",
+          "stepper-modelos"
+        ],
+        "componentes": [
+          "icones-complementares",
+          "nota"
+        ],
+        "tokens": [
+          "--base-do-icone",
+          "--color-base-do-icone",
+          "--painel-lateral-desfoque",
+          "--painel-lateral-faixa-vidro"
+        ]
+      }
     }
   ],
   "publicacoes": [
