@@ -1,5 +1,5 @@
 {
-  "atual": "v107",
+  "atual": "v108",
   "versoes": [
     {
       "versao": "v1",
@@ -3740,6 +3740,63 @@
         "tokens": []
       },
       "publicada_em": "2026-12-09T06:02:55.837Z"
+    },
+    {
+      "versao": "v108",
+      "fonte_sha": "00b3fd3dde5e8ca8d1d3e51e440518df654abbe3",
+      "data": "2026-12-11T16:45:07.962Z",
+      "status": "publicada",
+      "inventario": "versoes/v108.json",
+      "removidos": {
+        "menu_grupos": [],
+        "menu_itens": [],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [],
+        "tokens": []
+      },
+      "adicionados": {
+        "menu_grupos": [
+          "stepper"
+        ],
+        "menu_itens": [
+          "feedback/nota",
+          "stepper/stepper-a11y",
+          "stepper/stepper-conteudo",
+          "stepper/stepper-controles",
+          "stepper/stepper-demo",
+          "stepper/stepper-estados",
+          "stepper/stepper-modelo-abas",
+          "stepper/stepper-modelo-acordeao",
+          "stepper/stepper-modelo-barra",
+          "stepper/stepper-modelo-icones",
+          "stepper/stepper-modelo-lateral",
+          "stepper/stepper-modelos",
+          "stepper/stepper-usage"
+        ],
+        "secoes": [
+          "Stepper"
+        ],
+        "ancoras": [
+          "nota",
+          "stepper-a11y",
+          "stepper-conteudo",
+          "stepper-controles",
+          "stepper-demo",
+          "stepper-estados",
+          "stepper-modelos",
+          "stepper-usage"
+        ],
+        "componentes": [
+          "icones-complementares",
+          "nota"
+        ],
+        "tokens": [
+          "--painel-lateral-desfoque",
+          "--painel-lateral-faixa-vidro"
+        ]
+      },
+      "publicada_em": "2026-12-11T16:45:07.962Z"
     }
   ],
   "publicacoes": [
@@ -4271,6 +4328,11 @@
     {
       "data": "2026-12-09T06:02:55.837Z",
       "versao": "v107",
+      "evento": "nova"
+    },
+    {
+      "data": "2026-12-11T16:45:07.962Z",
+      "versao": "v108",
       "evento": "nova"
     }
   ]
