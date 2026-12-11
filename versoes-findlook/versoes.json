@@ -1,5 +1,5 @@
 {
-  "atual": "v134",
+  "atual": "v135",
   "versoes": [
     {
       "versao": "v1",
@@ -4641,7 +4641,7 @@
       "versao": "v135",
       "fonte_sha": "c7a792df71d4eca90ceb4f228e0fbf60777c9d9f",
       "data": "2026-12-11T17:10:03.700Z",
-      "status": "retida",
+      "status": "publicada",
       "inventario": "versoes-findlook/v135.json",
       "removidos": {
         "menu_grupos": [],
@@ -4688,7 +4688,8 @@
           "--painel-lateral-desfoque",
           "--painel-lateral-faixa-vidro"
         ]
-      }
+      },
+      "publicada_em": "2026-12-11T18:53:43.074Z"
     }
   ],
   "publicacoes": [
@@ -5356,6 +5357,11 @@
       "data": "2026-12-09T06:02:49.654Z",
       "versao": "v134",
       "evento": "nova"
+    },
+    {
+      "data": "2026-12-11T18:53:43.074Z",
+      "versao": "v135",
+      "evento": "aceita"
     }
   ]
 }
