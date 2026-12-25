@@ -3797,6 +3797,71 @@
         ]
       },
       "publicada_em": "2026-12-11T16:45:07.962Z"
+    },
+    {
+      "versao": "v109",
+      "fonte_sha": "0fce56546ffb6a410e23f2ad3aa197649fe94dd0",
+      "data": "2026-12-25T23:56:17.063Z",
+      "status": "retida",
+      "inventario": "versoes/v109.json",
+      "removidos": {
+        "menu_grupos": [],
+        "menu_itens": [],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [],
+        "tokens": [
+          "--ds-etq-sombra"
+        ]
+      },
+      "adicionados": {
+        "menu_grupos": [
+          "sobreposicoes"
+        ],
+        "menu_itens": [
+          "buttons/botoes-alinhamento",
+          "campos/campos-cep",
+          "campos/campos-formatos",
+          "cards/card-carregando",
+          "cards/card-divisor",
+          "cards/card-graficos",
+          "cards/card-icones",
+          "cards/card-mapa",
+          "cards/card-promocao",
+          "cards/card-responsivo",
+          "cards/card-titulos",
+          "icons/icone-ilustrado",
+          "sobreposicoes/sobreposicoes"
+        ],
+        "secoes": [
+          "Sobreposicoes"
+        ],
+        "ancoras": [
+          "icone-ilustrado"
+        ],
+        "componentes": [
+          "campo-de-cep",
+          "card-de-promocao",
+          "esqueleto-do-card",
+          "icone-ilustrado",
+          "mini-grafico",
+          "sobreposicao"
+        ],
+        "tokens": [
+          "--anel-de-foco",
+          "--base-do-icone",
+          "--base-do-icone-desabilitado",
+          "--campo-borda-foco",
+          "--campo-fundo-foco",
+          "--color-base-do-icone",
+          "--color-base-do-icone-desabilitado",
+          "--espaco-entre-campos",
+          "--espaco-entre-colunas-de-campos",
+          "--text-caption-sm",
+          "--tw-ring-offset-shadow",
+          "--tw-ring-shadow"
+        ]
+      }
     }
   ],
   "publicacoes": [
