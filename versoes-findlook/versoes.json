@@ -1,5 +1,5 @@
 {
-  "atual": "v135",
+  "atual": "v136",
   "versoes": [
     {
       "versao": "v1",
@@ -4690,6 +4690,73 @@
         ]
       },
       "publicada_em": "2026-12-11T18:53:43.074Z"
+    },
+    {
+      "versao": "v136",
+      "fonte_sha": "8115b347995437937f7c9ed5da4e1279e37fd267",
+      "data": "2026-12-26T01:02:09.252Z",
+      "status": "publicada",
+      "inventario": "versoes-findlook/v136.json",
+      "removidos": {
+        "menu_grupos": [],
+        "menu_itens": [],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [],
+        "tokens": []
+      },
+      "adicionados": {
+        "menu_grupos": [
+          "sobreposicoes"
+        ],
+        "menu_itens": [
+          "buttons/botoes-alinhamento",
+          "campos/campos-com-formato",
+          "campos/espaco-entre-campos",
+          "cards/card-carregando",
+          "cards/card-divisor",
+          "cards/card-graficos",
+          "cards/card-icones",
+          "cards/card-mapa",
+          "cards/card-perfil-loja",
+          "cards/card-promocao",
+          "cards/card-responsivo",
+          "cards/card-titulos",
+          "icons/icone-ilustrado",
+          "sobreposicoes/sobreposicoes"
+        ],
+        "secoes": [
+          "Sobreposicoes"
+        ],
+        "ancoras": [],
+        "componentes": [
+          "campos-de-formulario",
+          "card-com-barra-lateral",
+          "card-de-promocao",
+          "esqueleto-do-card",
+          "icone-ilustrado",
+          "mini-grafico",
+          "sobreposicao"
+        ],
+        "tokens": [
+          "--campos-espaco-colunas",
+          "--campos-espaco-vertical",
+          "--color-input-borda-erro",
+          "--color-input-borda-foco",
+          "--color-input-fundo-foco",
+          "--color-mensagem-de-erro-fundo",
+          "--foco-contorno",
+          "--input-borda-erro",
+          "--input-borda-foco",
+          "--input-fundo-foco",
+          "--mensagem-de-erro-fundo",
+          "--painel-lateral-degrade-topo",
+          "--text-caption-sm",
+          "--tw-ring-offset-shadow",
+          "--tw-ring-shadow"
+        ]
+      },
+      "publicada_em": "2026-12-26T01:02:09.252Z"
     }
   ],
   "publicacoes": [
@@ -5362,6 +5429,11 @@
       "data": "2026-12-11T18:53:43.074Z",
       "versao": "v135",
       "evento": "aceita"
+    },
+    {
+      "data": "2026-12-26T01:02:09.252Z",
+      "versao": "v136",
+      "evento": "nova"
     }
   ]
 }
