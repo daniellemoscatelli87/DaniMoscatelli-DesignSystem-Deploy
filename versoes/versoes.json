@@ -3862,6 +3862,79 @@
           "--tw-ring-shadow"
         ]
       }
+    },
+    {
+      "versao": "v110",
+      "fonte_sha": "b0ed00ee52f48e9a268f93108982ee27d0e86dd7",
+      "data": "2026-12-28T02:06:19.136Z",
+      "status": "retida",
+      "inventario": "versoes/v110.json",
+      "removidos": {
+        "menu_grupos": [],
+        "menu_itens": [],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [],
+        "tokens": [
+          "--ds-etq-sombra"
+        ]
+      },
+      "adicionados": {
+        "menu_grupos": [
+          "sobreposicoes"
+        ],
+        "menu_itens": [
+          "buttons/botoes-alinhamento",
+          "campos/campos-cep",
+          "campos/campos-formatos",
+          "cards/card-carregando",
+          "cards/card-divisor",
+          "cards/card-graficos",
+          "cards/card-icones",
+          "cards/card-mapa",
+          "cards/card-promocao",
+          "cards/card-responsivo",
+          "cards/card-titulos",
+          "icons/icone-ilustrado",
+          "sobreposicoes/sobreposicoes"
+        ],
+        "secoes": [
+          "Sobreposicoes"
+        ],
+        "ancoras": [
+          "icone-ilustrado"
+        ],
+        "componentes": [
+          "campo-de-cep",
+          "card-de-promocao",
+          "esqueleto-do-card",
+          "gradiente-animado",
+          "icone-ilustrado",
+          "mini-grafico",
+          "sobreposicao"
+        ],
+        "tokens": [
+          "--anel-de-foco",
+          "--base-do-icone",
+          "--base-do-icone-desabilitado",
+          "--campo-borda-foco",
+          "--campo-fundo-foco",
+          "--color-base-do-icone",
+          "--color-base-do-icone-desabilitado",
+          "--espaco-entre-campos",
+          "--espaco-entre-colunas-de-campos",
+          "--gradiente-animado-1",
+          "--gradiente-animado-2",
+          "--gradiente-animado-3",
+          "--gradiente-animado-4",
+          "--gradiente-animado-5",
+          "--gradiente-animado-6",
+          "--gradiente-animado-base",
+          "--text-caption-sm",
+          "--tw-ring-offset-shadow",
+          "--tw-ring-shadow"
+        ]
+      }
     }
   ],
   "publicacoes": [
