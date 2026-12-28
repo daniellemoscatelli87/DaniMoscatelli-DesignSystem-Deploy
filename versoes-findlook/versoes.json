@@ -1,5 +1,5 @@
 {
-  "atual": "v136",
+  "atual": "v137",
   "versoes": [
     {
       "versao": "v1",
@@ -4757,6 +4757,40 @@
         ]
       },
       "publicada_em": "2026-12-26T01:02:09.252Z"
+    },
+    {
+      "versao": "v137",
+      "fonte_sha": "93ff3348111e8e7b7d1444e139bd74daeb93b5be",
+      "data": "2026-12-28T03:24:05.636Z",
+      "status": "publicada",
+      "inventario": "versoes-findlook/v137.json",
+      "removidos": {
+        "menu_grupos": [],
+        "menu_itens": [],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [],
+        "tokens": []
+      },
+      "adicionados": {
+        "menu_grupos": [],
+        "menu_itens": [],
+        "secoes": [],
+        "ancoras": [],
+        "componentes": [
+          "gradiente-animado"
+        ],
+        "tokens": [
+          "--gradiente-animado-1",
+          "--gradiente-animado-2",
+          "--gradiente-animado-3",
+          "--gradiente-animado-4",
+          "--gradiente-animado-5",
+          "--gradiente-animado-6",
+          "--gradiente-animado-base"
+        ]
+      },
+      "publicada_em": "2026-12-28T03:24:05.636Z"
     }
   ],
   "publicacoes": [
@@ -5433,6 +5467,11 @@
     {
       "data": "2026-12-26T01:02:09.252Z",
       "versao": "v136",
+      "evento": "nova"
+    },
+    {
+      "data": "2026-12-28T03:24:05.636Z",
+      "versao": "v137",
       "evento": "nova"
     }
   ]
