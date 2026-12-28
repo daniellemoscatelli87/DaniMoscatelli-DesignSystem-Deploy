@@ -1,5 +1,5 @@
 {
-  "atual": "v108",
+  "atual": "v110",
   "versoes": [
     {
       "versao": "v1",
@@ -3867,7 +3867,7 @@
       "versao": "v110",
       "fonte_sha": "b0ed00ee52f48e9a268f93108982ee27d0e86dd7",
       "data": "2026-12-28T02:06:19.136Z",
-      "status": "retida",
+      "status": "publicada",
       "inventario": "versoes/v110.json",
       "removidos": {
         "menu_grupos": [],
@@ -3934,7 +3934,8 @@
           "--tw-ring-offset-shadow",
           "--tw-ring-shadow"
         ]
-      }
+      },
+      "publicada_em": "2026-12-28T02:34:55.025Z"
     }
   ],
   "publicacoes": [
@@ -4472,6 +4473,11 @@
       "data": "2026-12-11T16:45:07.962Z",
       "versao": "v108",
       "evento": "nova"
+    },
+    {
+      "data": "2026-12-28T02:34:55.025Z",
+      "versao": "v110",
+      "evento": "aceita"
     }
   ]
 }
